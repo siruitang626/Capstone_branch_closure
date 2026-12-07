@@ -1,0 +1,11 @@
+step,n_records,reason
+fdic_2018_nontype11,7640,non-full-service offices excluded
+fdic_2018_noncbsa,19622,outside CBSA markets (bucketed)
+fdic_2018_ct,200,CT-containing CBSAs excluded
+fdic_2024_nontype11,5022,non-full-service offices excluded
+fdic_2024_noncbsa,17696,outside CBSA markets (bucketed)
+fdic_2024_ct,178,CT-containing CBSAs excluded
+cfpb_dedup,0,duplicate complaint_id removed
+cfpb_zip_buckets,9542,"non-5-digit or missing ZIP (truncated/suppressed; counted, never imputed)"
+hud_unresolved,43,complaint ZIP not found in same-quarter crosswalk
+county_noncbsa,838,allocated complaints outside CBSA markets (bucketed)
